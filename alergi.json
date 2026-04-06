@@ -1,0 +1,54 @@
+{
+    "resourceType": "AllergyIntolerance",
+    "identifier": [
+        {
+            "system": "http://sys-ids.kemkes.go.id/allergy/100028164",
+            "use": "official",
+            "value": "2025-11-26-0001"
+        }
+    ],
+    "clinicalStatus": {
+        "coding": [
+            {
+                "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+                "code": "active",
+                "display": "Active"
+            }
+        ]
+    },
+    "verificationStatus": {
+        "coding": [
+            {
+                "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+                "code": "unconfirmed",
+                "display": "Unconfirmed"
+            }
+        ]
+    },
+    "category": [
+        "food"
+    ],
+    "code": {
+        "coding": [
+            {
+                "system": "http://snomed.info/sct",
+                "code": "424213003",
+                "display": "No known food allergy"
+            }
+        ],
+        "text": "Tidak Ada Alergy"
+    },
+    "patient": {
+        "display": "NAMA PASIEN",
+        "reference": "Patient/P000001"
+    },
+    "encounter": {
+     "reference": "Encounter/encounterId",
+        "display": "Kunjungan NAMA PASIEN 26 november 2025"
+    },
+    "recordedDate": "2025-11-26T09:51:58+07:00",
+    "recorder": {
+            "reference": "Practitioner/100000",
+            "display": "DR. PRACTITIONER 100000"
+    }
+}

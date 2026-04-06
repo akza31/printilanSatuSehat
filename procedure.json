@@ -1,0 +1,57 @@
+{
+        "resourceType": "Procedure",
+        "status": "completed",
+        "category": {
+            "coding": [
+                {
+                    "system": "http://snomed.info/sct",
+                    "code": "387713440",
+                    "display": "Surgical procedure"
+                }
+            ],
+            "text": "Surgical procedure"
+        },
+        "code": {
+            "coding": [
+                {
+                    "system": "http://hl7.org/fhir/sid/icd-9-cm",
+                    "code": "23.49",
+                    "display": "Other dental restoration"
+                }
+            ]
+        },
+        "subject": {
+            "reference": "Patient/P0000001"
+        },
+        "encounter": {
+            "reference": "Encounter/encounterId",
+            "display": "Tindakan Other dental restoration"
+        },
+        "performedPeriod": {
+            "start": "2026-03-18T09:59:00+07:00",
+            "end": "2026-03-18T10:25:08+07:00"
+        },
+        "performer": [
+            {
+                "actor": {
+                    "reference": "Practitioner/100000000"
+                }
+            }
+        ],
+        "reasonCode": [
+            {
+                "coding": [
+                    {
+                        "system": "http://hl7.org/fhir/sid/icd-10",
+                        "code": "Z01.2",
+                        "display": ""
+                    }
+                ]
+            }
+        ],
+        "note": [
+            {
+                "text": "Other dental restoration"
+            }
+        ]
+    }

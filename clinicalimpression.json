@@ -1,0 +1,65 @@
+{
+    "resourceType": "ClinicalImpression",
+    "identifier": [
+        {
+            "system": "http://sys-ids.kemkes.go.id/clinicalimpression/100028164",
+            "use": "official",
+            "value": "Prognosis_0001"
+        }
+    ],
+    "status": "completed",
+    "description": "Konsul hasil papsmear, Konsultasi hasil papsmear, konsultasi hasil papsmear",
+    "subject": {
+       "reference": "Patient/P000001",
+        "display": "NAMA PASIEN"
+    },
+    "encounter": {
+     "reference": "Encounter/encounterId",
+        "display": "Kunjungan NAMA PASIEN 26 november 2025"
+    },
+    "effectiveDateTime": "2025-11-26T09:51:58+07:00",
+    "date": "2025-11-26T09:51:58+07:00",
+    "assessor": {
+        "reference": "Practitioner/1000000"
+    },
+    "problem": [
+        {
+            "reference": "Condition/conditionId"
+        }
+    ],
+    "investigation": [
+        {
+            "code": {
+                "text" : ""
+            }
+        }
+    ],
+    "summary": "Konsul hasil papsmear, Konsultasi hasil papsmear, konsultasi hasil papsmear",
+    "finding": [
+        {
+            "itemCodeableConcept": {
+                "coding": [
+                    {
+                        "system": "http://hl7.org/fhir/sid/icd-10",
+                        "code": "N72",
+                        "display": "Inflammatory disease of cervix uteri"
+                    }
+                ]
+            },
+            "itemReference": {
+                "reference": "Condition/conditionId"
+            }
+        }
+    ],
+    "prognosisCodeableConcept": [
+        {
+            "coding": [
+                {
+                    "system": "http://snomed.info/sct",
+                    "code": "170968001",
+                    "display": "Prognosis good"
+                }
+            ]
+        }
+    ]
+}

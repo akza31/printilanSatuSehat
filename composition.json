@@ -1,0 +1,64 @@
+{
+    "resourceType": "Composition",
+    "identifier": {
+        "system": "http://sys-ids.kemkes.go.id/composition/100028164",
+        "value": "20251126-001"
+    },
+    "status": "final",
+    "type": {
+        "coding": [
+            {
+                "system": "http://loinc.org",
+                "code": "18842-5",
+                "display": "Discharge summary"
+            }
+        ]
+    },
+    "category": [
+        {
+            "coding": [
+                {
+                    "system": "http://loinc.org",
+                    "code": "LP173421-1",
+                    "display": "Report"
+                }
+            ]
+        }
+    ],
+    "subject": {
+        "reference": "Patient/P000001",
+        "display": "NAMA PASIEN"
+    },
+    "encounter": {
+        "reference": "Encounter/encounterId",
+        "display": "Kunjungan NAMA PASIEN 26 november 2025"
+    },
+    "date": "2025-11-26T09:51:58+07:00",
+    "author": [
+        {
+            "reference": "Practitioner/100000",
+            "display": "DR. Practitioner 100000"
+        }
+    ],
+    "title": "Resume Medis Rawat Jalan",
+    "custodian": {
+        "reference": "Organization/orgId"
+    },
+    "section": [
+        {
+            "code": {
+                "coding": [
+                    {
+                        "system": "http://loinc.org",
+                        "code": "42344-2",
+                        "display": "Discharge diet (narrative)"
+                    }
+                ]
+            },
+            "text": {
+                "status": "additional",
+                "div": "tidak ada"
+            }
+        }
+    ]
+}
