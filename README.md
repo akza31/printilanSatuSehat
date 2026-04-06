@@ -7,7 +7,7 @@ ada juga contoh php yang siap di eksekusi dengan cron job
 
 untuk info lebih lanjut bisa hub via tele : @akzha31
 <ul>
-<li>Menerima Konsultasi dan Bimbingan Teknis Satu Sehat dan ERM BPJS</li>
-<li>Menerima Konsultasi pengembangan SIMRS & RME</li>
+<li>Menerima Konsultasi Bridging E-Klaim, Satu Sehat dan ERM BPJS</li>
+<li>Menerima Konsultasi Pengembangan SIMRS & RME</li>
 <li>Menerima Konsultasi Terkait MRMIK (AKREDITASI)</li>
 </ul>
